@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="capturas/icono.png" width="96" alt="Icono de Gestor de Tareas">
+<img src="capturas/logo.png" width="96" alt="Icono de Gestor de Tareas">
 
 # Gestor de Tareas
 
